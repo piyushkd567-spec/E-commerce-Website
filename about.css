@@ -1,0 +1,83 @@
+.about-section{
+    min-height:85vh;
+    padding:80px 8%;
+    background:#F8F9FA;
+}
+
+.about-container{
+    max-width:1100px;
+    margin:auto;
+    text-align:center;
+}
+
+.about-container h1{
+    font-size:42px;
+    margin-bottom:20px;
+    color:#232F3E;
+}
+
+.about-intro{
+    font-size:18px;
+    line-height:1.7;
+    max-width:750px;
+    margin:0 auto 50px;
+    color:#555;
+}
+
+.about-card{
+    background:#fff;
+    padding:35px;
+    margin:25px 0;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.about-card i{
+    font-size:35px;
+    color:#FF9900;
+    margin-bottom:15px;
+}
+
+.about-card h2{
+    color:#232F3E;
+    margin-bottom:15px;
+}
+
+.about-card p{
+    color:#555;
+    line-height:1.7;
+}
+
+@media(max-width:600px){
+    .about-section{
+        padding:50px 5%;
+    }
+
+    .about-container h1{
+        font-size:30px;
+    }
+}
+.navbar{
+    background:#232F3E !important;
+}
+
+.navbar .links{
+    color:#ffffff;
+}
+
+.navbar .links:hover,
+.navbar .links.active{
+    color:#FF9900;
+}
+
+.navbar .user-link{
+    color:#ffffff;
+}
+
+.navbar .cart-item-count{
+    color:#ffffff;
+}
+
+.navbar .theme-toggle{
+    color:#ffffff;
+}

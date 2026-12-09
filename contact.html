@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar bg">
+    <ul class="links-container">
+        <li class="link-items"><a href="/" class="links">Home</a></li>
+        <li class="link-items"><a href="search.html" class="links">Products</a></li>
+        <li class="link-items"><a href="about.html" class="links">About</a></li>
+        <li class="link-items"><a href="contact.html" class="links active">Contact</a></li>
+    </ul>
+
+    <div class="user-intraction">
+        <div class="cart">
+            <a href="cart.html">
+                <img class="cart-icon" src="img/cart.png" alt="Cart">
+            </a>
+            <span class="cart-item-count">00</span>
+        </div>
+
+        <div class="user">
+            <a href="user.html" class="user-link" id="user-link">
+                <i class="fa-solid fa-user"></i>
+                <span id="user-name">Login</span>
+            </a>
+
+            <div class="user-dropdown" id="user-dropdown">
+                <p id="profile-name"></p>
+                <p id="profile-email"></p>
+                <button id="logout-btn">Sign Out</button>
+            </div>
+        </div>
+
+        <button id="theme-toggle" class="theme-toggle">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </div>
+</nav>
+
+<section class="contact-section">
+
+    <div class="contact-heading">
+        <h1>Contact Us</h1>
+        <p>Have questions or need assistance? We'd love to hear from you.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h2>Get In Touch</h2>
+
+            <p>Feel free to contact us for any questions, suggestions or support.</p>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h3>Email</h3>
+                    <p>support@example.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <h3>Phone</h3>
+                    <p>+91 9876543210</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h3>Address</h3>
+                    <p>Mumbai, Maharashtra, India</p>
+                </div>
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+
+        </div>
+
+        <div class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <form id="contact-form">
+
+                <div class="input-group">
+                    <label for="contact-name">Your Name</label>
+                    <input type="text" id="contact-name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="contact-email">Your Email</label>
+                    <input type="email" id="contact-email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="contact-subject">Subject</label>
+                    <input type="text" id="contact-subject" placeholder="Enter subject" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" rows="5" placeholder="Write your message..." required></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="common.js"></script>
+
+<script>
+const contactForm=document.getElementById("contact-form");
+
+contactForm.addEventListener("submit",function(event){
+    event.preventDefault();
+
+    const name=document.getElementById("contact-name").value.trim();
+    const email=document.getElementById("contact-email").value.trim();
+    const subject=document.getElementById("contact-subject").value.trim();
+    const message=document.getElementById("contact-message").value.trim();
+
+    if(!name||!email||!subject||!message){
+        alert("Please fill all fields.");
+        return;
+    }
+
+    let messages=JSON.parse(localStorage.getItem("contactMessages"))||[];
+
+    messages.push({
+        name,
+        email,
+        subject,
+        message,
+        date:new Date().toLocaleString()
+    });
+
+    localStorage.setItem("contactMessages",JSON.stringify(messages));
+
+    alert("Your message has been submitted successfully!");
+
+    contactForm.reset();
+});
+</script>
+
+</body>
+</html>

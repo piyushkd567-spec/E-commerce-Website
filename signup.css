@@ -1,0 +1,94 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family:Arial,sans-serif;
+}
+.form-section{
+width:100%;
+height:100vh;
+position:relative;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#f5f5f5;
+}
+.form-container{
+width:85%;
+max-width:1150px;
+min-width:300px;
+height:80vh;
+background:#fff;
+overflow:hidden;
+z-index:2;
+display:flex;
+box-shadow:0 0 100px rgba(0,0,0,0.2);
+}
+.form{
+width:60%;
+padding:40px 50px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+.form-heading{
+font-size:35px;
+font-weight:500;
+margin-bottom:25px;
+font-family:Georgia,serif;
+}
+.form input:not([type="checkbox"]){
+width:100%;
+height:53px;
+margin:6px 0;
+padding:10px 15px;
+border:2px solid #ddd;
+border-radius:7px;
+outline:none;
+font-size:15px;
+}
+.form input:focus{
+border-color:#c9b77c;
+}
+.form input::placeholder{
+color:#aaa;
+}
+.terms-container{
+display:flex;
+align-items:center;
+margin-top:25px;
+font-size:14px;
+}
+.terms-container input{
+margin-right:8px;
+cursor:pointer;
+}
+.terms-container a{
+color:#222;
+}
+.submit-btn{
+width:135px;
+padding:17px;
+margin:30px 0 25px;
+background:#c9b77c;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+font-family:Georgia,serif;
+}
+.submit-btn:hover{
+background:#b6a366;
+}
+.other-form-link{
+color:#222;
+font-size:14px;
+font-weight:500;
+}
+.form-img{
+width:40%;
+height:100%;
+object-fit:cover;
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online-Retail-Product</title>
+    <link rel="stylesheet" href="product.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Stalinist+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Stalinist+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar bg">
+    <ul class="links-container">
+        <li class="link-items"><a href="index.html" class="links">Home</a></li>
+        <li class="link-items"><a href="search.html" class="links active">Products</a></li>
+        <li class="link-items"><a href="about.html" class="links">About</a></li>
+        <li class="link-items"><a href="contact.html" class="links">Contacts</a></li>
+    </ul>
+    <div class="user-intraction">
+        <div class="cart">
+            <a href="cart.html">
+                <img class="cart-icon" src="img/cart.png" alt="Cart">
+            </a>
+            <span class="cart-item-count">00</span>
+        </div>
+        <div class="user">
+    <span class="username"></span>
+    <a href="user.html">
+        <img class="user-icon" src="img/user.png" alt="User">
+    </a>
+</div>
+    </div>
+</nav>
+    <!--Product Details-->
+    <section class="product-section">
+        <img src="img/product-image.png" class="product-images" alt="productBG">
+        <div class="product-detail">
+            <h1 class="product-title">Premium Sofa</h1>
+            <p class="product-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam quia voluptatum ratione inventore quo qui maiores rerum ullam quod vel?</p>
+            <div class="ratings">
+    <img src="img/no fill star.png" class="star rating-input" alt="star1">
+    <img src="img/no fill star.png" class="star rating-input" alt="star2">
+    <img src="img/no fill star.png" class="star rating-input" alt="star3">
+    <img src="img/no fill star.png" class="star rating-input" alt="star4">
+    <img src="img/no fill star.png" class="star rating-input" alt="star5">
+</div>
+            <p class="prices">$599</p>
+            <div class="btn-container">
+                <button class="product-btn buy-btn">Buy Now</button>
+                <button class="product-btn cart-btn">Add to cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="details-section">
+        <h1 class="section-title">Details</h1>
+        <p class="details-des">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ab et nulla eligendi dolorum tenetur dolor accusantium ratione, repellat fugiat consequuntur!Lorem ipsum dolor, sit amet consectetur adipisicing elit. Pariatur facilis natus soluta dolore dolores explicabo aliquam corporis quasi numquam ad cumque nisi vel officiis dolorum tenetur sapiente, sit veritatis facere Lorem ipsum dolor sit amet consectetur adipisicing elit. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint aliquam, et similique iusto, deleniti temporibus fugiat delectus accusamus deserunt excepturi, assumenda qui quisquam. Quasi illo repellendus tempora! Culpa, temporibus cumque.<br><br>Fugit quo porro tenetur sed nobis suscipit repudiandae repellat ipsa rerum hic, qui quod fuga ipsam magni et quae odio. Sequi, animi? Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae nemo sed cumque ipsum nulla unde optio dignissimos eum quod, blanditiis quam voluptatem ducimus libero cupiditate officiis ea harum officia dolorem. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatibus debitis nihil expedita est aut laborum molestiae! Quas laudantium obcaecati, assumenda iure alias nulla, similique cum quaerat distinctio possimus commodi hic.
+        </p>
+    </section>
+
+    <section class="review-section">
+        <h1 class="section-title">Reviews</h1>
+        <div class="review-container">
+            <div class="review-card">
+                <div class="user-dp" data-rating="4.9"><img src="img/user 1.png" alt="user image1"></div>
+                <h1 class="review-title">They Sell Best Product!!</h1>
+                <p class="review">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint et maxime aliquam neque id temporibus!</p>
+            </div>
+            <div class="review-card">
+                <div class="user-dp" data-rating="4.4"><img src="img/user 2.png" alt="user image2"></div>
+                <h1 class="review-title">Product Deliverd On Time </h1>
+                <p class="review">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint et maxime aliquam neque id temporibus!</p>
+            </div>
+            <div class="review-card">
+                <div class="user-dp" data-rating="5.0"><img src="img/user 3.png" alt="user image3"></div>
+                <h1 class="review-title">They Have Good Product</h1>
+                <p class="review">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint et maxime aliquam neque id temporibus!</p>
+            </div>
+            <div class="review-card">
+                <div class="user-dp" data-rating="4.1"><img src="img/user 4.png" alt="user image4"></div>
+                <h1 class="review-title">Product Quality Is Best</h1>
+                <p class="review">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint et maxime aliquam neque id temporibus!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="add-review-section">
+        <h1 class="section-title">Add a Review</h1>
+        <input class="review-headline" type="text" placeholder="review-headline">
+        <textarea class="review-field" placeholder="review"></textarea>
+        <p class="rating-text">How much you will rate the Product</p>
+        <div class="ratings">
+                <img src="img/no fill star.png" class="star" alt="star1">
+                <img src="img/no fill star.png" class="star" alt="star2">
+                <img src="img/no fill star.png" class="star" alt="star3">
+                <img src="img/no fill star.png" class="star" alt="star4">
+                <img src="img/no fill star.png" class="star" alt="star5">
+        </div>
+        <button class="add-review-btn">Submit Review</button>
+    </section>    
+    <!--Similar product-->
+    <section class="best-selling-product-section">
+        <h1 class="section-title">Similar Product</h1>
+        <div class="product-container">
+            <div class="product-card">
+                <img src="img/product-1 (1).png" alt="product-1" class="product-img">
+                <p class="product-name">lights <i class="fa-solid fa-arrow-right"></i></p>
+            </div>
+            <div class="product-card">
+                <img src="img/product-2.png" alt="product-2" class="product-img">
+                <p class="product-name">Tall Tabel <i class="fa-solid fa-arrow-right"></i></p>
+            </div>
+            <div class="product-card">
+                <img src="img/product-3.png" alt="product-3" class="product-img">
+                <p class="product-name">Tabel <i class="fa-solid fa-arrow-right"></i></p>
+            </div>
+            <div class="product-card">
+                <img src="img/product-4.png" alt="product-4" class="product-img">
+                <p class="product-name">Sofa <i class="fa-solid fa-arrow-right"></i></p>
+            </div>
+        </div>
+    </section>
+    <footer>Made By Piyush</footer>
+<script src="common.js"></script>
+<script src="product.js"></script>
+</body>
+</html>

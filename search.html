@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Retail - Search</title>
+<link href="style.css" rel="stylesheet">
+<link href="search.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Stalinist+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Stalinist+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar bg">
+<ul class="links-container">
+<li class="link-items"><a href="index.html" class="links active">Home</a></li>
+<li class="link-items"><a href="search.html" class="links">Products</a></li>
+<li class="link-items"><a href="about.html" class="links">About</a></li>
+<li class="link-items"><a href="contact.html" class="links">Contacts</a></li>
+</ul>
+
+<div class="user-intraction">
+<div class="cart">
+<a href="cart.html">
+<img class="cart-icon" src="img/cart.png" alt="Cart Image">
+</a>
+<span class="cart-item-count">00</span>
+</div>
+<div class="user">
+<a href="user.html">
+<img class="user-icon" src="img/user.png" alt="User Icon">
+</a>
+</div>
+</div>
+</nav>
+
+<section class="serach-listing">
+
+<h1 class="section-title">Sofas</h1>
+
+<div class="search-controls">
+<input type="text" id="search-input" placeholder="Search sofas...">
+<input type="number" id="min-price" placeholder="Min Price">
+<input type="number" id="max-price" placeholder="Max Price">
+
+<select id="sort-price">
+<option value="">Sort By Price</option>
+<option value="low">Low to High</option>
+<option value="high">High to Low</option>
+</select>
+
+<button id="filter-btn">Apply Filter</button>
+<button id="reset-btn">Reset</button>
+</div>
+
+<div class="product-container" id="product-container">
+
+<div class="product-card" data-name="Sofa 1">
+<img src="img/sofa-1.png" alt="Sofa 1" class="sofa-img">
+<p class="product-price">$499 <i class="fa-solid fa-arrow-right"></i></p>
+<button class="wishlist-btn" aria-label="Add Sofa 1 to wishlist"><i class="fa-regular fa-heart"></i></button>
+</div>
+
+<div class="product-card" data-name="Sofa 2">
+<img src="img/sofa-2.png" alt="Sofa 2" class="sofa-img">
+<p class="product-price">$550 <i class="fa-solid fa-arrow-right"></i></p>
+<button class="wishlist-btn" aria-label="Add Sofa 2 to wishlist"><i class="fa-regular fa-heart"></i></button>
+</div>
+
+<div class="product-card" data-name="Sofa 3">
+<img src="img/sofa-3.png" alt="Sofa 3" class="sofa-img">
+<p class="product-price">$499 <i class="fa-solid fa-arrow-right"></i></p>
+<button class="wishlist-btn" aria-label="Add Sofa 3 to wishlist"><i class="fa-regular fa-heart"></i></button>
+</div>
+
+<div class="product-card" data-name="Sofa 4">
+<img src="img/sofa-4.png" alt="Sofa 4" class="sofa-img">
+<p class="product-price">$499 <i class="fa-solid fa-arrow-right"></i></p>
+<button class="wishlist-btn" aria-label="Add Sofa 4 to wishlist"><i class="fa-regular fa-heart"></i></button>
+</div>
+
+<div class="product-card" data-name="Sofa 5">
+<img src="img/sofa-5.png" alt="Sofa 5" class="sofa-img">
+<p class="product-price">$400 <i class="fa-solid fa-arrow-right"></i></p>
+<button class="wishlist-btn" aria-label="Add Sofa 5 to wishlist"><i class="fa-regular fa-heart"></i></button>
+</div>
+
+<div class="product-card" data-name="Sofa 6">
+<img src="img/sofa-6.png" alt="Sofa 6" class="sofa-img">
+<p class="product-price">$450 <i class="fa-solid fa-arrow-right"></i></p>
+<button class="wishlist-btn" aria-label="Add Sofa 6 to wishlist"><i class="fa-regular fa-heart"></i></button>
+</div>
+
+<div class="product-card" data-name="Sofa 7">
+<img src="img/sofa-7.png" alt="Sofa 7" class="sofa-img">
+<p class="product-price">$525 <i class="fa-solid fa-arrow-right"></i></p>
+<button class="wishlist-btn" aria-label="Add Sofa 7 to wishlist"><i class="fa-regular fa-heart"></i></button>
+</div>
+
+<div class="product-card" data-name="Sofa 8">
+<img src="img/sofa-8.png" alt="Sofa 8" class="sofa-img">
+<p class="product-price">$499 <i class="fa-solid fa-arrow-right"></i></p>
+<button class="wishlist-btn" aria-label="Add Sofa 8 to wishlist"><i class="fa-regular fa-heart"></i></button>
+</div>
+
+<div class="product-card" data-name="Sofa 9">
+<img src="img/sofa-9.png" alt="Sofa 9" class="sofa-img">
+<p class="product-price">$499 <i class="fa-solid fa-arrow-right"></i></p>
+<button class="wishlist-btn" aria-label="Add Sofa 9 to wishlist"><i class="fa-regular fa-heart"></i></button>
+</div>
+
+</div>
+<p id="no-products" hidden>No products found.</p>
+
+</section>
+
+<footer>Made By Piyush</footer>
+
+<script src="common.js"></script>
+<script src="search.js"></script>
+
+</body>
+</html>

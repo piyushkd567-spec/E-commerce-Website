@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Stalinist+One&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Stalinist+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!--Navbar-->
+<nav class="navbar bg">
+    <ul class="links-container">
+    <li class="link-items"><a href="/" class="links active">Home</a></li>
+<li class="link-items"><a href="search.html" class="links">Products</a></li>
+<li class="link-items"><a href="about.html" class="links">About</a></li>
+<li class="link-items"><a href="contact.html" class="links">Contact</a></li>
+    </ul>
+    <div class="user-intraction">
+        <div class="cart">
+            <a href="cart.html">
+                <img class="cart-icon" src="img/cart.png" alt="Cart Image">
+            </a>
+            <span class="cart-item-count">00</span>
+        </div>
+        <div class="user">
+    <a href="user.html" class="user-link" id="user-link">
+        <i class="fa-solid fa-user"></i>
+        <span id="user-name">Login</span>
+    </a>
+    <div class="user-dropdown" id="user-dropdown">
+        <p id="profile-name"></p>
+        <p id="profile-email"></p>
+        <button id="logout-btn">Sign Out</button>
+    </div>
+</div>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </div>
+</nav>
+
+    <!--header-->
+    <header class="header">
+        <h1 class="logo"><span>Premium</span> Quality</h1>
+    </header>
+<section class="best-selling-product-section">
+    <h1 class="section-title">Best Selling Products</h1>
+    <div class="product-container">
+        <div class="product-card" data-name="Lights" data-price="120" data-image="img/product-1 (1).png">
+            <button class="home-wishlist"><i class="fa-regular fa-heart"></i></button>
+            <img src="img/product-1 (1).png" alt="Lights" class="product-img">
+            <p class="product-name">Lights <i class="fa-solid fa-arrow-right"></i></p>
+            <p class="home-price">$120</p>
+            <button class="home-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-name="Tall Table" data-price="250" data-image="img/product-2.png">
+            <button class="home-wishlist"><i class="fa-regular fa-heart"></i></button>
+            <img src="img/product-2.png" alt="Tall Table" class="product-img">
+            <p class="product-name">Tall Table <i class="fa-solid fa-arrow-right"></i></p>
+            <p class="home-price">$250</p>
+            <button class="home-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-name="Table" data-price="180" data-image="img/product-3.png">
+            <button class="home-wishlist"><i class="fa-regular fa-heart"></i></button>
+            <img src="img/product-3.png" alt="Table" class="product-img">
+            <p class="product-name">Table <i class="fa-solid fa-arrow-right"></i></p>
+            <p class="home-price">$180</p>
+            <button class="home-cart-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card" data-name="Sofa" data-price="499" data-image="img/product-4.png">
+            <button class="home-wishlist"><i class="fa-regular fa-heart"></i></button>
+            <img src="img/product-4.png" alt="Sofa" class="product-img">
+            <p class="product-name">Sofa <i class="fa-solid fa-arrow-right"></i></p>
+            <p class="home-price">$499</p>
+            <button class="home-cart-btn">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+    <section class="image-mid-section">
+        <div class="image-collage">
+            <div class="image-collection">
+                <img src="img/poster-1.png" alt="img1" class="collage-image">
+                <img src="img/poster-2.png" alt="img2" class="collage-image">
+                <img src="img/poster-3.png" alt="img3" class="collage-image">
+
+            </div>
+        </div>
+    </section>
+    
+    <section class="review-section">
+        <h1 class="section-title">What Our <span>Customer</span> Says About Us</h1>
+        <div class="review-container">
+            <div class="review-card">
+                <div class="user-dp" data-rating="4.9"><img src="img/user 1.png" alt="user image1"></div>
+                <h1 class="review-title">They Sell Best Product!!</h1>
+                <p class="review">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint et maxime aliquam neque id temporibus!</p>
+            </div>
+            <div class="review-card">
+                <div class="user-dp" data-rating="4.4"><img src="img/user 2.png" alt="user image2"></div>
+                <h1 class="review-title">Product Deliverd On Time </h1>
+                <p class="review">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint et maxime aliquam neque id temporibus!</p>
+            </div>
+            <div class="review-card">
+                <div class="user-dp" data-rating="5.0"><img src="img/user 3.png" alt="user image3"></div>
+                <h1 class="review-title">They Have Good Product</h1>
+                <p class="review">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint et maxime aliquam neque id temporibus!</p>
+            </div>
+            <div class="review-card">
+                <div class="user-dp" data-rating="4.1"><img src="img/user 4.png" alt="user image4"></div>
+                <h1 class="review-title">Product Quality Is Best</h1>
+                <p class="review">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint et maxime aliquam neque id temporibus!</p>
+            </div>
+        </div>
+    </section>
+    <!--end section-->
+    <section class="end-section">
+        <div class="section-item-container">
+            <img src="img/bg-3.png" alt="bg img1" class="section-bg">
+            <div class="section-info">
+                <h1 class="title">Order <span>Now</span></h1>
+                <p class="info">Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, a dicta itaque impedit rerum obcaecati recusandae officiis ipsam deserunt illum!</p>
+
+            </div>
+        </div>
+    </section>
+    <section class="newsletter-section">
+    <h1>Subscribe to Our Newsletter</h1>
+    <p>Get updates about new products and special offers.</p>
+    <form id="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+    </form>
+</section>
+<div id="toast"></div>
+    <footer>Made By Piyush</footer>
+    <script src="home.js"></script>
+    <script src="user.js"></script>
+    <script src="common.js"></script>
+</body>
+</html>

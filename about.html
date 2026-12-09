@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar bg">
+    <ul class="links-container">
+        <li class="link-items"><a href="/" class="links">Home</a></li>
+<li class="link-items"><a href="search.html" class="links">Products</a></li>
+<li class="link-items"><a href="about.html" class="links active">About</a></li>
+<li class="link-items"><a href="contact.html" class="links">Contact</a></li>
+    </ul>
+
+    <div class="user-intraction">
+        <div class="cart">
+            <a href="cart.html">
+                <img class="cart-icon" src="img/cart.png" alt="Cart">
+            </a>
+            <span class="cart-item-count">00</span>
+        </div>
+
+        <div class="user">
+            <a href="user.html" class="user-link" id="user-link">
+                <i class="fa-solid fa-user"></i>
+                <span id="user-name">Login</span>
+            </a>
+
+            <div class="user-dropdown" id="user-dropdown">
+                <p id="profile-name"></p>
+                <p id="profile-email"></p>
+                <button id="logout-btn">Sign Out</button>
+            </div>
+        </div>
+
+        <button id="theme-toggle" class="theme-toggle">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </div>
+</nav>
+
+<section class="about-section">
+    <div class="about-container">
+        <h1>About Our Store</h1>
+        <p class="about-intro">
+            Welcome to our online shopping store! We believe shopping
+            should be simple, convenient and enjoyable.
+        </p>
+
+        <div class="about-card">
+            <i class="fa-solid fa-bullseye"></i>
+            <h2>Our Mission</h2>
+            <p>
+                Our mission is to provide quality products at affordable
+                prices while delivering a smooth shopping experience.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <i class="fa-solid fa-eye"></i>
+            <h2>Our Vision</h2>
+            <p>
+                We aim to make online shopping easier and more accessible
+                by offering a wide range of products in one place.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <i class="fa-solid fa-star"></i>
+            <h2>Why Choose Us?</h2>
+            <p>
+                Quality products, affordable prices, easy navigation
+                and a customer-friendly shopping experience.
+            </p>
+        </div>
+    </div>
+</section>
+
+<script src="common.js"></script>
+
+</body>
+</html>

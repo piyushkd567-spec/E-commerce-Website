@@ -1,0 +1,113 @@
+.product-section{
+    width: 100%;
+    margin-top: 120px;
+    padding: 0px 5vw;
+    display: flex;
+    gap: 40px;
+}
+.product-images{
+    width: 70%;
+    height: 600px;
+    object-fit: cover;
+}
+.product-title{
+    font-size:60px;
+    font-family: 'cinzel',serif;
+}
+.product-description{
+    margin: 30px 0px;
+    font-family: 'lato',sans-serif;
+    opacity: 0.5;
+    font-size: 20px;
+    line-height: 30px;
+}
+.ratings{
+    display: flex;
+}
+.ratings .star{
+    width: 30px;
+    height: 30px;
+}
+.rating-count{
+    font-family: 'lato',sans-serif;
+    opacity: 0.4;
+    font-size: 14px;
+    line-height: 40px;
+    margin-left: 20px;
+}
+.prices{
+    font-size: 60px;
+    margin: 30px 0px;
+}
+.product-btn{
+    padding: 15px 40px;
+    border: none;
+    color: #fff;
+    outline: none;
+    margin-right: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+.buy-btn{
+    background-color: #d5be8b;
+}
+.cart-btn{
+    background-color: #190c05;
+}
+
+.details-section, .add-review-section{
+    width: 100%;
+    padding: 100px 5vw 0px;
+}
+.details-des{
+    line-height: 30px;
+    font-size: 20px;
+    opacity: 0.5;
+}
+.review-headline, .review-field{
+    width: 100%;
+    height: 40px;
+    border: 2px solid #c9c9c9;
+    margin: 10px 0px;
+    padding: 10px;
+    line-height: 40px;
+    color: #000;
+    text-transform: capitalize;
+    outline: none;
+}
+::placeholder{
+    color: #c9c9c9;
+}
+.review-field{
+    height: 160px;
+    resize: none;
+    padding: 0px 10px;
+}
+.review-headline:focus, .review-field:focus{
+    border-color: #d5be8b;
+}
+.review-headline:focus::placeholder, .review-field:focus::placeholder{
+    color: #d5be8b;
+}
+.rating-text{
+    color: #c9c9c9;
+    text-transform: uppercase;
+    margin: 10px 0px;
+}
+.ratings{
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+.add-review-btn{
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+    color: #fff;
+    background-color: #d5be8b;
+    font-size: 16px;
+    text-transform: capitalize;
+    margin-top: 30px;
+    cursor: pointer;
+}

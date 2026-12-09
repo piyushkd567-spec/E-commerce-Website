@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="user.css">
+</head>
+<body>
+<nav class="navbar bg">
+<ul class="links-container">
+<li class="link-items"><a href="index.html" class="links">Home</a></li>
+<li class="link-items"><a href="search.html" class="links">Products</a></li>
+<li class="link-items"><a href="about.html" class="links">About</a></li>
+<li class="link-items"><a href="contact.html" class="links">Contacts</a></li>
+</ul>
+</nav>
+
+<section class="profile-section">
+<div class="profile-card">
+<img src="img/user.png" alt="User" class="profile-icon">
+<h1>My Profile</h1>
+<h2 class="username">User</h2>
+<p class="email"></p>
+<button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+</section>
+
+<script src="common.js"></script>
+<script>
+const user=JSON.parse(localStorage.getItem('user'));
+if(user){
+document.querySelector('.username').innerText=user.name || 'User';
+document.querySelector('.email').innerText=user.email || '';
+}
+function logout(){
+localStorage.removeItem('user');
+window.location.href='login.html';
+}
+</script>
+</body>
+</html>

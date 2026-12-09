@@ -1,0 +1,44 @@
+
+.profile-section{
+min-height:80vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px;
+}
+.profile-card{
+width:350px;
+padding:40px;
+text-align:center;
+background:#fff;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+.profile-icon{
+width:90px;
+height:90px;
+object-fit:contain;
+}
+.profile-card h1{
+font-family:'Cinzel',serif;
+margin:20px 0;
+}
+.username{
+font-family:'Lato',sans-serif;
+font-size:24px;
+}
+.email{
+margin:15px 0;
+color:#666;
+}
+.logout-btn{
+padding:12px 30px;
+border:none;
+background:#412D15;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+.logout-btn:hover{
+background:#654522;
+}
